@@ -5,7 +5,7 @@ package.
 <Section Label="Functions for finite $p$-groups">
 <Heading>Functions for finite <M>p</M>-groups</Heading>
 Let <M>G</M> be a finite <M>p</M>-group given by a consistent polycyclic 
-presentation as Pc group.
+presentation as a Pc group.
 <ManSection>
 <Func Name="LCSFactorTypes" Arg="G"/>
 <Description>
